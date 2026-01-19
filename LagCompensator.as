@@ -217,7 +217,7 @@ void MapActivate() {
 	late_init();
 }
 
-HookReturnCode MapChange() {
+HookReturnCode MapChange(const string& in _szNextMap) {
 	stop_polling();
 	return HOOK_CONTINUE;
 }
